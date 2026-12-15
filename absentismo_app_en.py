@@ -109,7 +109,7 @@ st.markdown(f"""
 
 @st.cache_data
 def carregar_dados():
-    ficheiro_excel = "absentismo_tratado_para_powerbi1.xlsx"
+    ficheiro_excel = "base de dados/absentismo_tratado_para_powerbi1.xlsx"
     df = pd.read_excel(ficheiro_excel)
     
     return df
