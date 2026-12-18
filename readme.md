@@ -10,7 +10,7 @@ Dashboard interativo em Streamlit que transforma três anos de registos de assid
 
 > **Nota sobre os dados:** registos reais de assiduidade (jan/2024 a set/2026, 51 colaboradores de mão de obra direta), tratados e anonimizados. Os nomes de colaboradores que aparecem na aplicação são fictícios. Os colaboradores que saíram da empresa não constam dos registos de origem, por isso os anos anteriores estão incompletos.
 
-![Visão geral do dashboard](images/dashboard_overview.png)
+![Visão geral do dashboard](dashboard_overview.png)
 
 ## Principais resultados
 
@@ -26,13 +26,13 @@ Dashboard interativo em Streamlit que transforma três anos de registos de assid
 - **Diferença entre departamentos:** Produção 9,2% contra Higienização 1,2%.
 - **Tendência nos registos disponíveis:** 7,43% (2024), 8,39% (2025) e 9,35% (2026, jan–set). Como faltam os colaboradores que saíram, esta subida pode estar exagerada.
 
-![Tendência](images/absenteeism_trend.png)
+![Tendência](absenteeism_trend.png)
 
 | Por causa | Por dia da semana |
 |---|---|
-| ![Ausências por causa](images/absenteeism_by_category.png) | ![Ausências por dia da semana](images/absenteeism_weekday.png) |
+| ![Ausências por causa](absenteeism_by_category.png) | ![Ausências por dia da semana](absenteeism_weekday.png) |
 
-![Pareto](images/absenteeism_pareto.png)
+![Pareto](absenteeism_pareto.png)
 
 ## O que a aplicação faz
 
